@@ -1,0 +1,80 @@
+@media (max-width: 900px) {
+
+  .catelog-section {
+    padding: 0 24px;
+  }
+  .containers {
+    padding: 40px 24px;
+  }
+  .card-container-info {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+ 
+  .card-container-title {
+    font-size: 1.25rem;
+  }
+ 
+  .show-cards li {
+    flex: 0 0 150px;
+    height: 90px;
+  }
+ 
+  .show-cards li::before {
+    font-size: 5rem;
+  }
+}
+ 
+@media (max-width: 480px) {
+ 
+  .trending-shows,
+  .card-info h2 {
+    font-size: 1.1rem;
+  }
+ 
+  .show-cards li {
+    flex: 0 0 120px;
+    height: 75px;
+  }
+ 
+  .show-cards li::before {
+    font-size: 4rem;
+  }
+ 
+  .card-container-title {
+    font-size: 1.1rem;
+  }
+ 
+  .card-container-subtitle {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width:768px) {
+
+    .navbar {
+        margin: 0 24px;
+    }
+    .title-card {
+        font-size: 2rem;
+    }
+    .card-container-subtitle {
+        font-size: 1.1rem;
+    }
+    .started-form {
+        flex-direction: column;
+        height: auto;
+    }
+    .started-form button {
+        height: 50px;
+    }
+    .info-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 24px;
+    }
+    .footer-links {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
